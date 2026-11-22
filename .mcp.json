@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sidekick": {
+      "type": "http",
+      "url": "https://mcp.heysidekick.app/mcp"
+    }
+  }
+}

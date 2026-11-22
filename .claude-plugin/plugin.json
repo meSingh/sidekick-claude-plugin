@@ -1,0 +1,19 @@
+{
+  "name": "sidekick",
+  "displayName": "Sidekick for Google Tasks",
+  "version": "1.0.0",
+  "description": "Ask Claude what's overdue, plan your week and tidy up your Google Tasks. Nothing is deleted until you've seen exactly what would go and said yes.",
+  "author": {
+    "name": "Sidekick",
+    "email": "support@heysidekick.app",
+    "url": "https://heysidekick.app/"
+  },
+  "homepage": "https://heysidekick.app/ai/",
+  "license": "MIT",
+  "keywords": ["google-tasks", "tasks", "to-do", "productivity", "planning"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://heysidekick.app/docs/ai/",
+  "supportUrl": "https://heysidekick.app/support/",
+  "privacyPolicyUrl": "https://heysidekick.app/privacy/",
+  "termsOfServiceUrl": "https://heysidekick.app/terms/"
+}
