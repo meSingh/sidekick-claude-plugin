@@ -9,6 +9,7 @@
     "url": "https://heysidekick.app/"
   },
   "homepage": "https://heysidekick.app/ai/",
+  "repository": "https://github.com/meSingh/sidekick-claude-plugin",
   "license": "MIT",
   "keywords": ["google-tasks", "tasks", "to-do", "productivity", "planning"],
   "icon": "./assets/icon.png",
