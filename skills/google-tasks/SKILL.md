@@ -42,10 +42,10 @@ After a change, confirm in one line what changed and in which list.
 
 Google Tasks has no bin: a deleted task is gone. Every delete takes two steps, and neither is ever skipped.
 
-1. Call `preview_delete` with the tasks to remove. It changes nothing and returns the exact list that would go, including steps under each task, with a `preview_token`.
-2. Show the person that whole list and ask. Only after a clear yes, call `delete_tasks` with the token.
+1. Call `preview_delete` with the tasks to remove. It changes nothing and returns the exact list that would go, including steps under each task, with a `preview_token` that names that preview.
+2. Show the person that whole list and ask. Only after a clear yes, call `delete_tasks` with the `preview_token`.
 
-The token lasts 10 minutes and works once. If it's refused because it expired or a task changed, make a new preview and show it again.
+A preview lasts 10 minutes and works once. If it's refused because it expired or a task changed, make a new preview and show it again.
 
 For duplicates, `find_duplicates` returns groups, each with a task it suggests keeping and why. Show the groups, then pass each group's remove tasks to `preview_delete` along with the ones being kept.
 
@@ -55,7 +55,7 @@ Prefer completing to deleting when a task was simply done.
 
 - The free plan works with one Google account and one of its lists. `list_task_lists` shows the other lists by name, marked as needing Premium. Creating a list also needs Premium.
 - When a tool says a list needs Sidekick Premium, or that a limit was reached, tell the person in plain words what it said and when it resets. Don't retry around it, and offer to do the job within the one list where that makes sense.
-- The person chooses which Google account and lists Claude may use on their Sidekick account page, `https://account.heysidekick.app`. If a list they expect is missing, point them there.
+- The person chooses which Google account and lists Claude may use on their Sidekick account page. If a list they expect is missing, point them there.
 
 ## Out of scope
 
