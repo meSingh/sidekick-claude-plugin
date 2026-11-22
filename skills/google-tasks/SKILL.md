@@ -16,7 +16,7 @@ The Sidekick connector reads and changes the person's real Google Tasks. Every c
 
 ## What's on my plate
 
-Use `review_pending`, and pass the person's local date as `today`. It groups open tasks into overdue, due today, due in the next 7 days, no due date, and stale.
+Use `review_pending`, with the person's local date as `today`. It groups open tasks into overdue, due today, due in the next 7 days, no due date, and stale.
 
 - Lead with overdue and due today. Name the tasks; don't just count them.
 - Say what can wait: tasks with no date, and ones due later in the week.
@@ -30,9 +30,9 @@ Start from `review_pending`, then propose a plan in the chat: what to do each da
 
 ## Adding and changing tasks
 
-- `add_task` adds a task. Leave `list_id` out for the default list. Pass `parent_task_id` to add a step under a task.
+- `add_task` adds a task. Leave `list_id` out for the default list. Set `parent_task_id` to add a step under a task.
 - For several tasks at once (a packing list, meeting actions), show the list in chat first and add them once they say yes.
-- `update_task` changes the title, notes or due date. Fields left out stay as they are; pass `null` to clear notes or a date.
+- `update_task` changes the title, notes or due date. Fields left out stay as they are; set a field to `null` to clear notes or a date.
 - `complete_task` and `reopen_task` mark a task done or not done. To complete a task named in words, find it with `search_tasks` first.
 - `move_task` reorders a task, nests it under another as a step, lifts a step back out, or moves it to another list. Its steps move with it.
 
@@ -47,7 +47,7 @@ Google Tasks has no bin: a deleted task is gone. Every delete takes two steps, a
 
 A preview lasts 10 minutes and works once. If it's refused because it expired or a task changed, make a new preview and show it again.
 
-For duplicates, `find_duplicates` returns groups, each with a task it suggests keeping and why. Show the groups, then pass each group's remove tasks to `preview_delete` along with the ones being kept.
+For duplicates, `find_duplicates` returns groups, each with a task it suggests keeping and why. Show the groups, then give each group's remove tasks to `preview_delete` along with the ones being kept.
 
 Prefer completing to deleting when a task was simply done.
 
