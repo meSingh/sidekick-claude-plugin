@@ -1,7 +1,7 @@
 {
   "name": "sidekick",
   "displayName": "Sidekick for Google Tasks",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Ask Claude what's overdue, plan your week and tidy up your Google Tasks. Nothing is deleted until you've seen exactly what would go and said yes.",
   "author": {
     "name": "Sidekick",
