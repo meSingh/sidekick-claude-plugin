@@ -1,6 +1,6 @@
-# Sidekick for Google Tasks
+# Google Tasks MCP Server (Sidekick)
 
-A Claude plugin that lets you ask Claude about your Google Tasks the way you'd ask a person: what's overdue and what can wait, what to take on this week, add "Book the car service" for next Tuesday, find the tasks you wrote down twice. Every change lands in Google Tasks straight away, so you see it in Gmail, Calendar and the Tasks app.
+A remote MCP server for Google Tasks, packaged as a Claude plugin by Sidekick. Ask Claude about your Google Tasks the way you'd ask a person: what's overdue and what can wait, what to take on this week, add "Book the car service" for next Tuesday, find the tasks you wrote down twice. Every change lands in Google Tasks straight away, so you see it in Gmail, Calendar and the Tasks app.
 
 Nothing is deleted until you've seen exactly which tasks would go and said yes. Google Tasks has no bin, so that step is never skipped.
 
