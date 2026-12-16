@@ -1,6 +1,6 @@
 # Claude Plugin for Google Tasks MCP Server (Sidekick)
 
-![Google Tasks MCP Server, by Sidekick: ask Claude what's overdue, plan your week and tidy up your Google Tasks](.github/banner.png)
+![Google Tasks MCP Server, by Sidekick: ask Claude what's overdue, plan your week and tidy up your Google Tasks](https://heysidekick.app/img/badges/claude-plugin-banner.png)
 
 [![Listed in the Claude Directory](https://heysidekick.app/img/badges/claude-directory.svg)](https://claude.ai/directory/connectors/sidekick) [![Sidekick on the Mac App Store](https://heysidekick.app/img/badges/mac-app-store-black.svg)](https://apps.apple.com/app/id6831289377)
 
