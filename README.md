@@ -11,7 +11,7 @@ Nothing is deleted until you've seen exactly which tasks would go and said yes. 
 
 ## Connecting
 
-1. Install the plugin and open its connector.
+1. Add the plugin to Claude and open its connector.
 2. Sign in on Google's own page. Sidekick asks only for your tasks and your email address.
 3. Choose which Google account and which lists Claude can use.
 
