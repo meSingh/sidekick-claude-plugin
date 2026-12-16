@@ -13,13 +13,9 @@ Nothing is deleted until you've seen exactly which tasks would go and said yes. 
 - **The Sidekick connector**, a remote MCP server run by Sidekick, with tools to read, search, add, edit, complete, move and delete tasks.
 - **A skill**, google-tasks, that tells Claude how to use those tools well: review before planning, confirm before changing several tasks, and always preview a delete.
 
-## Signing in
-
-Sidekick asks only for your tasks and your email address, and you sign in on Google's own page. You choose which Google account and which lists Claude can use, and you can change that or disconnect at any time from your Sidekick account page, <https://account.heysidekick.app>.
-
 ## What it sends, and where
 
-The connector sends each request Claude makes (for example "list the tasks due this week", or a new task's title, notes and date) to Sidekick's server, which passes it to Google Tasks under the permission you gave. Your tasks pass through to answer you: they're held only briefly, never logged, and never used to train AI. The plugin itself runs no code on your computer.
+The connector sends each request Claude makes (for example "list the tasks due this week", or a new task's title, notes and date) to Sidekick's server, which passes it to Google Tasks with access only to your tasks and your email address. Your tasks pass through to answer you: they're held only briefly, never logged, and never used to train AI. The plugin itself runs no code on your computer.
 
 Privacy policy: <https://heysidekick.app/privacy/>
 
