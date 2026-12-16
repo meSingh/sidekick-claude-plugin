@@ -2,7 +2,7 @@
 
 ![Sidekick for Google Tasks](https://heysidekick.app/img/badges/claude-plugin-banner.png)
 
-Talk to your Google Tasks in plain words: what's overdue and what can wait, what to take on this week, the tasks you wrote down twice. Every change lands in Google Tasks straight away, so your to-do list stays the same on your phone, in Gmail and in Google Calendar.
+Ask Claude about your Google Tasks the way you'd ask a person: what's overdue and what can wait, what to take on this week, the tasks you wrote down twice. Every change lands in Google Tasks straight away, so your to-do list stays the same on your phone, in Gmail and in Google Calendar.
 
 ## What you can do
 
