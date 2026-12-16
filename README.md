@@ -2,7 +2,7 @@
 
 ![Google Tasks MCP Server, by Sidekick: ask Claude what's overdue, plan your week and tidy up your Google Tasks](https://heysidekick.app/img/badges/claude-plugin-banner.png)
 
-[![Listed in the Claude Directory](https://heysidekick.app/img/badges/claude-directory.svg)](https://claude.ai/directory/connectors/sidekick) [![Sidekick on the Mac App Store](https://heysidekick.app/img/badges/mac-app-store-black.svg)](https://apps.apple.com/app/id6831289377)
+[![Listed in the Claude Directory](https://heysidekick.app/img/badges/claude-directory.svg)](https://claude.ai/directory/connectors/sidekick)
 
 A remote MCP server for Google Tasks, packaged as a Claude plugin by Sidekick. Ask Claude about your Google Tasks the way you'd ask a person: what's overdue and what can wait, what to take on this week, add "Book the car service" for next Tuesday, find the tasks you wrote down twice. Every change lands in Google Tasks straight away, so you see it in Gmail, Calendar and the Tasks app.
 
