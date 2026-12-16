@@ -1,12 +1,8 @@
 # Claude Plugin for your Google Tasks by Sidekick
 
-<div align="center">
-
 ![Sidekick for Google Tasks](https://heysidekick.app/img/badges/claude-plugin-banner.png)
 
-[![Plugin in the Claude Directory](https://heysidekick.app/img/badges/claude-plugin.svg)](https://claude.ai/customize/plugins/id/041bffdf-9f84-4ee9-84d9-4a5b8f01df4e%40anthropic-plugin-directory?via=directory) [![Connector in the Claude Directory](https://heysidekick.app/img/badges/claude-connector.svg)](https://claude.ai/directory/connectors/sidekick)
-
-</div>
+[![Plugin in the Claude Directory](https://heysidekick.app/img/badges/claude-plugin.svg)](https://claude.ai/directory/plugins/sidekick) [![Connector in the Claude Directory](https://heysidekick.app/img/badges/claude-connector.svg)](https://claude.ai/directory/connectors/sidekick)
 
 Ask Claude about your Google Tasks the way you'd ask a person: what's overdue and what can wait, what to take on this week, the tasks you wrote down twice. Every change lands in Google Tasks straight away, so your to-do list stays the same on your phone, in Gmail and in Google Calendar.
 
